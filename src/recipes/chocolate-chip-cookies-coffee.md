@@ -15,8 +15,8 @@ A more decadent spin on the classic [Triple Chocolate Cookies](./triple-choc-coo
 - 125g unsalted butter
 - 120g brown sugar
 - 110g white sugar
-- 2 teaspoons vanilla extract
-- 1/4 teaspoon almond extract
+- 2 teaspoons vanilla essence/extract
+- 1/4 teaspoon almond essence
 - 1 large egg
 - 1-2 shots (~30ml) espresso
 - 270g plain flour
@@ -38,7 +38,7 @@ A more decadent spin on the classic [Triple Chocolate Cookies](./triple-choc-coo
 3. Melt butter
 4. Add both sugars and mix until completely combined (ideally with an electric mixer)
    - ![mix1](../recipes/chocolate-chip-cookies-coffee/mix1.jpg)
-5. Add in the egg, vanilla and almond extract and beat until combined and fluffy
+5. Add in the egg, vanilla extract and almond essence and beat until combined and fluffy
    - ![mix2](../recipes/chocolate-chip-cookies-coffee/mix2.jpg)
 6. Pour in the cooled espresso until almost combined
    - ![mix3](../recipes/chocolate-chip-cookies-coffee/mix3.jpg)
